@@ -24,7 +24,4 @@ Dies ermöglichen die Circuit Breaker. Ein Circuit Breaker kann durch Betätigun
 ### Gruppen
 Um ermöglichen zu können, dass ein Nutzer auch mehrere Balkone mit *Pigeon Defender* Geräten ausstatten kann, gibt es die Möglichkeit Geräte zu Gruppen zusammenzufügen. So kann ein Nutzern alle seine Geräte nach dem Balkon gruppieren, auf dem sie sich befinden. Somit findet die Kommunikation zwischen den Geräten nur innerhalb der Gruppe statt. Dadurch wird verhindert, dass ein Sensor auf einem Balkon einen Aktor eines anderen Balkons auslöst.
 
-Implementierungsdetails zu den [Komponenten]() finden Sie auf den jeweiligen Seiten [Sensoren](), [Aktoren](), [Circuit Breaker]().
-
-
-// TODO links Komponenten
+Implementierungsdetails zu den [[Komponenten|Komponenten]] finden Sie auf den jeweiligen Seiten [[Sensoren|Sensoren]], [[Aktoren|Aktoren]], [[Circuit Breaker|Circuit Breaker]].
