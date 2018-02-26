@@ -1,1 +1,5 @@
-Welcome to the pigeon-defender wiki!
+Willkommen im *Pigeon Defender* Wiki! Wo nach suchen Sie?
+
+- [[Konzept|Konzept]]
+- [[Architektur|Architektur]]
+- [[Komponenten|Komponenten]]
