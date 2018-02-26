@@ -10,8 +10,8 @@ Darüber hinaus bietet AWS IoT einen [MQTT Broker](https://docs.aws.amazon.com/i
 ### AWS Cognito
 Damit User die Möglichkeit haben sich über die [[Web App|Web App]] zu registrieren und ihre Geräte zu verwalten, wird der Authentifizierungsdienst [AWS Cognito](https://aws.amazon.com/de/cognito/) verwendet. Da dieser Dienst sehr gut in die anderen AWS Dienste integriert ist, wird die nutzerbasierte Authentifizierung sehr stark vereinfacht. Ebenfalls können somit kritische Sicherheitsthemen zu AWS ausgelagert werden, was die Komplexität des Codes minimiert. 
 
-### AWS DynammoDB
-Zur Verwaltung der Geräte und Gruppen verwendet *Pigeon Defender* die [NoSQL Datenbank DynammoDB](https://aws.amazon.com/de/dynamodb/).
+### AWS DynamoDB
+Zur Verwaltung der Geräte und Gruppen verwendet *Pigeon Defender* die [NoSQL Datenbank DynamoDB](https://aws.amazon.com/de/dynamodb/).
 
 Dazu werden die Daten in die Tabellen **Devices** und **Groups** unterteilt. Diese Tabellen sind wie folgt strukturiert.
 
@@ -46,7 +46,7 @@ Dazu werden die Daten in die Tabellen **Devices** und **Groups** unterteilt. Die
 ### AWS Lambda
 Um die verwendeten AWS Dienste zusammenzuführen wie in [[Architektur|Architektur]] beschrieben, wird der FaaS Dienst [AWS Lambda](https://aws.amazon.com/de/lambda/features/) verwendet.
 
-Dazu wird eine Lambda Funktion ausgeführt, wenn eine MQTT Nachricht auf das Topic `/sensors/*` gepublished wird. Diese greift auf die DynammoDB Tabellen *Devices* und *Groups* zu und published daraufhin wieder auf die Topics `/actors/<actor-id>` der entsprechenden Aktoren, falls notwendig.
+Dazu wird eine Lambda Funktion ausgeführt, wenn eine MQTT Nachricht auf das Topic `/sensors/*` gepublished wird. Diese greift auf die DynamoDB Tabellen *Devices* und *Groups* zu und published daraufhin wieder auf die Topics `/actors/<actor-id>` der entsprechenden Aktoren, falls notwendig.
 
 Den zugehörigen Lambda Code finden Sie im [Modul `messaging`](https://github.com/jdepoix/pigeon-defender/tree/master/messaging).
 
