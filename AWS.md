@@ -53,4 +53,4 @@ Den zugehörigen Lambda Code finden Sie im [Modul `messaging`](https://github.co
 ### Serverless Framework
 Zum Deployment der AWS Services nutzt *Pigeon Defender* das [Serverless Framework](https://serverless.com/). Dieses ermöglicht es alle Konfigurationen der AWS Dienste über eine Konfigurationsdatei zu Verwalten und automatisiert zu deployen.
 
-Die Serverless Konfiguration von *Pigeon Defender* finden Sie [hier](https://github.com/jdepoix/pigeon-defender/blob/master/messaging/serverless.yml).
+Die Serverless Konfiguration von *Pigeon Defender* finden Sie [hier](https://github.com/jdepoix/pigeon-defender/blob/master/messaging/serverless.yml). Um Änderungen am Lambda Code oder der Serverless Konfiguration zu deployen, führen sie `serverless deploy` aus. Selbstverständlich muss dafür die [Serverless CLI lokal installiert](https://serverless.com/framework/docs/providers/aws/guide/installation/) sein.
