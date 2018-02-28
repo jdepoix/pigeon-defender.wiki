@@ -1,1 +1,1 @@
-<img src="https://github.com/jdepoix/pigeon-defender/blob/master/wiki/images/circuit-breaker_circuit.svg" alt="Circuit Breaker Schaltplan" width="600">
+<img src="https://github.com/jdepoix/pigeon-defender/blob/master/wiki/images/circuit-breaker_circuit.svg" alt="Circuit Breaker Schaltplan" width="300">
