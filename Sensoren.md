@@ -1,1 +1,1 @@
-// TODO
+<img src="https://github.com/jdepoix/pigeon-defender/blob/master/wiki/images/sensor_circuit.svg" alt="Sensor Schaltplan" width="600">
