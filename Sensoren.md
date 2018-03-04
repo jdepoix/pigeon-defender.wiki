@@ -1,4 +1,4 @@
-Der Sensor besteht aus einem Wemos D1 Mini ESP8266 Microcontroller und einem PIR Bewegungssensor, um Tauben auf dem Balkon erkennen zu können. Da der Sensor an einer beliebigen Stelle auf dem Balkon platziert werden soll, wird er mithilfe eines Wemos Battery Shields und einem LiPo Akku mit Strom versorgt.
+Der Sensor besteht aus einem Wemos D1 Mini ESP8266 Microcontroller und einem PIR Bewegungssensor, um Tauben auf dem Balkon erkennen zu können. Da der Sensor an einer beliebigen Stelle auf dem Balkon platziert werden soll, wird er mithilfe eines Wemos Battery Shields und einem LiPo-Akku mit Strom versorgt.
 
 Damit der Akku des Sensor möglichst lange hält wird die Stromversorgung des Wemos D1 Mini über das Signal des PIR Bewegungssensors eingeschaltet. Dazu ist der Sensor direkt mit dem Battery Shield verbunden und nur wenn der PIR Sensor eine Bewegung registriert wird über einen N-Kanal MOSFET der Wemos D1 Mini eingeschaltet.
 
