@@ -2,9 +2,10 @@
 
 ### Verwendete Bauteile
 * Wemos D1 Mini (ESP8266)
-* Wemos Battery Shield
-* 3.7V LiPo Akku
-* PIR Bewegungssensor
+* IRF3708 N-Kanal MOSFET
 * 1000µF Kondensator
 * 100Ω Widerstand
 * 10kΩ Widerstand
+* PIR Bewegungssensor
+* Wemos Battery Shield
+* 3.7V LiPo Akku
