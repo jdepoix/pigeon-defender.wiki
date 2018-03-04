@@ -21,3 +21,6 @@ Wenn der PIR Sensor kein Signal mehr liefert öffnet der MOSFET den Stromkreis w
 <img src="https://github.com/jdepoix/pigeon-defender/blob/master/wiki/images/sensor_circuit.svg" alt="Sensor Schaltplan" width="600">
 
 Im Schaltplan sind alle verwendeten Bauteile abgebildet. Das Wemos Battery Shield versorgt den PIR Sensor und den Wemos D1 Mini mit Strom. Ein 1000µF Kondensator zwischen GND und VCC sorgt für eine stabilere Stromversorgung. Der Signal-Ausgang des Sensors ist über einen strombegrenzenden 100Ω Widerstand mit dem Gate des IRF3709 N-Kanal MOSFET verbunden und steuert so den GND des Wemos D1 Mini. Der MOSFET wird über einen Pull-Down Widerstand auf GND gezogen, wenn kein Signal vom Sensor kommt. Zusätzlich ist hinter dem Pull-Down-Widerstand eine LED eingebaut, damit zu sehen ist, wann der Sensor ein High Signal gibt.
+
+### Implementierung
+Der Code für den ESP8266 ist in Arduino implementiert und ist [hier](https://github.com/jdepoix/pigeon-defender/blob/master/messaging/serverless.yml) zu finden.
